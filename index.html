@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TravelOrbit - Plan Your Dream Trip With AI</title>
+    <meta name="description" content="AI-powered trip planner and booking assistant. Generate itineraries and book trips instantly.">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <nav>
+            <a href="index.html" class="logo">TravelOrbit ✈️</a>
+            <div class="menu-toggle">☰</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="planner.html">AI Planner</a></li>
+                <li><a href="pricing.html">Pricing</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="#" class="btn btn-primary">Login</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>Plan Your Dream Trip With AI ✨</h1>
+        <p>Experience the future of travel. Chat with our AI to build personalized itineraries in seconds.</p>
+        <div style="margin-top: 2rem;">
+            <a href="planner.html" class="btn btn-white" style="background: white; color: var(--primary); margin-right: 1rem;">Start Planning</a>
+            <a href="#" class="btn btn-outline" style="border-color: white; color: white;">Login</a>
+        </div>
+    </section>
+
+    <!-- About / How it Works -->
+    <section class="section">
+        <h2 class="section-title">How AI Planning Works</h2>
+        <div class="grid-3">
+            <div class="card">
+                <h3>1. Chat with AI</h3>
+                <p>Tell us your destination, budget, and interests. Our AI understands your travel style.</p>
+            </div>
+            <div class="card">
+                <h3>2. Get Itinerary</h3>
+                <p>Receive a day-by-day plan complete with flights, hotels, and hidden gems.</p>
+            </div>
+            <div class="card">
+                <h3>3. Book Instantly</h3>
+                <p>Confirm your trip with one click. We handle bookings, payments, and invoices.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Top Destinations -->
+    <section class="section" style="background: var(--light-gray);">
+        <h2 class="section-title">Top Destinations</h2>
+        <div class="grid-3">
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1499856871940-b3ded9754339?auto=format&fit=crop&w=600&q=80" alt="Paris" style="width:100%; border-radius:5px; margin-bottom:1rem;">
+                <h3>Paris, France</h3>
+                <p>Romantic getaways planned to perfection.</p>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=600&q=80" alt="Bali" style="width:100%; border-radius:5px; margin-bottom:1rem;">
+                <h3>Bali, Indonesia</h3>
+                <p>Tropical paradise itineraries.</p>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1512453979798-5ea904ac66de?auto=format&fit=crop&w=600&q=80" alt="Switzerland" style="width:100%; border-radius:5px; margin-bottom:1rem;">
+                <h3>Zurich, Switzerland</h3>
+                <p>Alpine adventures and city tours.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-links">
+                <h4>TravelOrbit</h4>
+                <p>Your AI travel companion for seamless adventures.</p>
+                <div style="margin-top: 1rem;">
+                    <a href="#">Instagram</a>
+                    <a href="#">Twitter</a>
+                    <a href="#">YouTube</a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="planner.html">AI Planner</a></li>
+                    <li><a href="pricing.html">Pricing</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Legal</h4>
+                <ul>
+                    <li><a href="terms.html">Terms & Conditions</a></li>
+                    <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                    <li><a href="refund-policy.html">Refund Policy</a></li>
+                    <li><a href="shipping-policy.html">Shipping Policy</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2023 TravelOrbit. All rights reserved.
+        </div>
+    </footer>
+
+    <script>
+        document.querySelector('.menu-toggle').addEventListener('click', () => {
+            document.querySelector('.nav-links').classList.toggle('active');
+        });
+    </script>
+</body>
+</html>
